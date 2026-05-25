@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+type: software
+title: "proof-gate-patterns: Pattern Library and Design Discipline for Agent-Authored Proof Gates"
+authors:
+  - family-names: Whittaker
+    given-names: Brian
+    orcid: "https://orcid.org/0009-0009-3643-4672"
+    affiliation: "whittaker.ai and RRM Academy"
+repository-code: "https://github.com/rrmadmin/proof-gate-patterns"
+url: "https://arxiv.org/abs/XXXX.XXXXX"
+abstract: >
+  Reference implementation and pattern library for proof gates: agent-authored
+  deterministic verification contracts that resist sycophancy and
+  overtraining/undertraining distribution skew in LLM agent workflows.
+  Accompanies the research paper "Proof Gates: Sycophancy-Resistant
+  Self-Verification via Agent-Authored Postconditions."
+keywords:
+  - LLM agents
+  - self-verification
+  - sycophancy
+  - distribution skew
+  - AI alignment
+  - reproducibility
+  - agent-authored postconditions
+  - proof gates
+license: MIT
+date-released: "2026-05-25"
+version: "1.0.0"
+preferred-citation:
+  type: article
+  title: "Proof Gates: Sycophancy-Resistant Self-Verification via Agent-Authored Postconditions"
+  authors:
+    - family-names: Whittaker
+      given-names: Brian
+      orcid: "https://orcid.org/0009-0009-3643-4672"
+  year: 2026
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/XXXX.XXXXX"
+  notes: "arXiv ID placeholder; will be updated once paper is assigned."

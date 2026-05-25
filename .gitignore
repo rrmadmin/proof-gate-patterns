@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (in case examples grow code)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Python (in case docs build with mkdocs etc.)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Build / temp
+dist/
+build/
+out/
+tmp/
+*.tmp
+.cache/
+
+# Docs site build
+site/
+docs/_build/

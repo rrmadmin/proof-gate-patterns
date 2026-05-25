@@ -4,14 +4,14 @@ A pattern library for skill authors who want to add **proof gates** to their LLM
 
 A proof gate is deterministic verification code that the agent writes per task, runs against its own work product, and quotes the observable output as proof, with hard fix-before-pass-through semantics at a workflow boundary. The pattern is sycophancy-resistant and overtraining/undertraining-skew-resistant because the proof artifact is non-textual: neither pressure can quietly soften a grep result or a quoted sentence.
 
-This repository is the reproducibility artifact for the paper [*"Proof Gates: Sycophancy-Resistant Self-Verification via Agent-Authored Postconditions"*](https://arxiv.org/abs/XXXX.XXXXX) (Whittaker 2026). The frozen v1.0.0 tag is the exact snapshot the paper's Footnote 1 cites; the main branch will evolve with community contributions.
+This repository is the reproducibility artifact for the paper [*"Proof Gates: Sycophancy-Resistant Self-Verification via Agent-Authored Postconditions"*](https://arxiv.org/abs/XXXX.XXXXX) (Whittaker & Whittaker 2026). The frozen v1.0.0 tag is the exact snapshot the paper's Footnote 1 cites; the main branch will evolve with community contributions.
 
 ## Cite this work
 
 ```bibtex
 @article{whittaker2026proofgates,
   title={Proof Gates: Sycophancy-Resistant Self-Verification via Agent-Authored Postconditions},
-  author={Whittaker, Brian},
+  author={Whittaker, Brian and Whittaker, Naomi M.},
   journal={arXiv preprint arXiv:XXXX.XXXXX},
   year={2026}
 }

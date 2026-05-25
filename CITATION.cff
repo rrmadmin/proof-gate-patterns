@@ -6,6 +6,12 @@ authors:
     given-names: Brian
     orcid: "https://orcid.org/0009-0009-3643-4672"
     affiliation: "whittaker.ai and RRM Academy"
+  - family-names: Whittaker
+    given-names: Naomi
+    name-particle: ""
+    name-suffix: "MD"
+    orcid: "https://orcid.org/0000-0003-3706-3112"
+    affiliation: "RRM Academy"
 repository-code: "https://github.com/rrmadmin/proof-gate-patterns"
 url: "https://arxiv.org/abs/XXXX.XXXXX"
 abstract: >
@@ -33,6 +39,10 @@ preferred-citation:
     - family-names: Whittaker
       given-names: Brian
       orcid: "https://orcid.org/0009-0009-3643-4672"
+    - family-names: Whittaker
+      given-names: Naomi
+      name-suffix: "MD"
+      orcid: "https://orcid.org/0000-0003-3706-3112"
   year: 2026
   journal: "arXiv preprint"
   url: "https://arxiv.org/abs/XXXX.XXXXX"
